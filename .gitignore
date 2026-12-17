@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment and secrets
+.env
+*.key
+
+# Data, models and results
+data/
+models/
+*.pt
+*.pth
+*.onnx
+
+# Editors and OS
+.vscode/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
