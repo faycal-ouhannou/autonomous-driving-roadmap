@@ -30,5 +30,5 @@ PRG-S00-T006: set up Google Colab and check the GPU.
 |---|---|
 | Laptop | Lenovo ThinkPad, Intel i7, 32 GB RAM, no GPU |
 | OS | Windows (Ubuntu via WSL2 when needed) |
-| Python | 3.12.10 for projects (3.14 also installed) |
+| Python | 3.13 for projects (same as Colab) |
 | GPU training | Google Colab | 
