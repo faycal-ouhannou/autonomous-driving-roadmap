@@ -6,12 +6,11 @@
 - **Decision:** This repository tracks the program. Each project gets its own repository when it starts.
 - **Consequence:** Each project stays focused and easy to review.
 
-## ADR-002 — Python 3.12 for project work
+## ADR-002 — Python 3.13 for project work
 
-- **Context:** Python 3.14 is installed by default. Some ML libraries (PyTorch, Ultralytics, ONNX) are better tested on 3.12, and Colab uses 3.12.
-- **Decision:** Use Python 3.12 (`py -3.12`) in project virtual environments.
-- **Consequence:** Same behavior locally and on Colab.
-
+- **Context:** Google Colab runs Python 3.13 (checked on 2026-12-17: Python 3.13.18, PyTorch 2.14.1, CUDA 13.0, Tesla T4).
+- **Decision:** Use Python 3.13 (`py -3.13`) in local virtual environments.
+- **Consequence:** Same Python version locally and on Colab.
 ## ADR-003 — GitHub access over HTTPS
 
 - **Context:** Windows with Git Credential Manager; the repository was already cloned over HTTPS.
